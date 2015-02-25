@@ -1,5 +1,9 @@
 # Documentation
 
-Will be added soon :)
+Is not finished yet...
 
-[ResX Translation Tool 1.1](https://github.com/kirmir/ResxTranslationTool/releases/tag/v.1.1)
+## The requirements to resource files for using the tool
+
+It is expected that you localize your project by putting different text resource into ResX files the next way:
+* resources for the base project language are placed into SomeResources.resx file (without culture code suffix);
+* resources for every additional language are placed into SomeResources.XX.resx file, where XX - culture code (for example, de for German or ru for Russian).
