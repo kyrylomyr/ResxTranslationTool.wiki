@@ -4,7 +4,7 @@ Is not finished yet...
 
 ## The expected approach for localization 
 
-The project should be localized by putting different text resources into ResX files. The following approach should be used:
+The project should be localized by putting different text resources into ResX files. It is expected that the following approach is used:
 * resources for the base project language are placed into **SomeResources.resx** file (without culture code suffix);
 * resources for every additional language are placed into **SomeResources.XX.resx** file, where **XX** - culture code (e.g. **de** - for German, or **ru** - for Russian).
 * the base ResX file and files for additional languages are placed in the same folder.
@@ -18,12 +18,14 @@ Then the German file **SomeResources.de.resx** should have the resource:
 
 `MainWindowTitle = [translate me] Amazing application!`
 
-The tag means that this is a resource taken from the base language file, and that it will be translated into German language later. The value after tag shows what text should be translated. It is convenient because this way we don't have to look up to the base file during translation.
+The tag means that this is a resource taken from the base language file, and that it will be translated into German language later. The value after tag shows what the text that should be translated. It is convenient because this way we don't have to look up to the base file during translation.
 
 However, the idea is that developers don't have to translate the project into different languages. They should maintain only the base resource file. The tool has a feature for synchronizing all resource files and tagging every entry that should be translated.
 
 ## Synchronizing resource files
 
 ## Exporting resources for translation
+
+## Translating resources
 
 ## Importing translated resources
