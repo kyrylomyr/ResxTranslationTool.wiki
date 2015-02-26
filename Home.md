@@ -13,7 +13,7 @@ The tool is designed not only for simplifying developers life, but also for peop
 
 The project should localized the same way as it is [expected](#the-expected-approach-for-localization). Otherwise, the tool will not help much with translation.
 
-The UI contains several tabs corresponding to different project functions. Each function is described in a separate documentation section.
+The UI contains several tabs corresponding to different project features. Each feature is described in a separate documentation section.
 
 ## The expected approach for localization 
 
@@ -37,7 +37,7 @@ However, the idea is that developers don't have to translate the project into di
 
 ## Synchronizing resource files
 
-The **Synchronize function** checks resource files for invalid text entries and fixes files by removing old unnecessary entries and adding missing ones.
+The **Synchronize feature** checks resource files for invalid text entries and fixes files by removing old unnecessary entries and adding missing ones.
 
 [[Synchronize_Tab_Screenshot.png]]
 
