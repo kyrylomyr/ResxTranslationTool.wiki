@@ -9,8 +9,8 @@
 
 ## About the tool
 
-[[AppIcon.png|float]]
-The tool is designed not only for simplifying developers life, but also for people who translate text into different languages and doesn't know much about software development.
+
+The tool is designed not only for simplifying developers life, but also for people who translate text into different languages and doesn't [[AppIcon.png|float]] know much about software development.
 
 The project should localized the same way as it is [expected](#the-expected-approach-for-localization). Otherwise, the tool will not help much with translation.
 
