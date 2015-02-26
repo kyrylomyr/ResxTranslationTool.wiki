@@ -69,7 +69,11 @@ The tool finds all resource files by the specified mask and collects all entries
 
 ## Translating resources
 
+The **Translate feature** provides a possibility for manual translation of resources.
+
 [[Translate_Tab_Screenshot.png]]
+
+Basically, the tab is created for translators and serves as a simple editor. You can open and save the file with resources. The grid allows editing of **Translated Text** column. The original text resource that should be translated and the comment to it are shown in the corresponding columns. Double click on the **Original Text** cell copies the value to the **Translated Text** cell.
 
 ## Importing translated resources
 
