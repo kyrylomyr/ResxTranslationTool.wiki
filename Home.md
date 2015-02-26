@@ -37,7 +37,15 @@ However, the idea is that developers don't have to translate the project into di
 
 ## Synchronizing resource files
 
+In order to synchronize resources in ResX files you should select solution file (*.sln) and click *Synchronize Solution Resources*.
+
 [[Synchronize_Tab_Screenshot.png]]
+
+The tool searches for all resources in solution folder (including subfolders) which have files for different languages: only base files with at least one additional language file will be processed.
+
+The synchronization is done in 2 steps:
+1. Remove text entries from the additional files which are not present in the base file.
+1. Add new entries from the base file to the additional files. The values will be marked with tag.
 
 ## Exporting resources for translation
 
