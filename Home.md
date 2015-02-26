@@ -2,6 +2,10 @@
 
 Is not finished yet...
 
+Please, make sure that your project is localized the same way as it is expected. Otherwise, the tool will not help much with translation. The tool was designed not only for simplifying developers life, but also for people who translate text into different languages and don't know much about software development.
+
+The UI contains several tabs corresponding to different project functions.
+
 ## The expected approach for localization 
 
 The project should be localized by putting different text resources into ResX files. It is expected that the following approach is used:
