@@ -2,11 +2,17 @@
 
 Is not finished yet...
 
-## The requirements to resource files
+## The expected approach for localization 
 
-It is expected that you localize your project by putting different text resources into ResX files the next way:
+The project should be localized by putting different text resources into ResX files. The following approach should be used:
 * resources for the base project language are placed into **SomeResources.resx** file (without culture code suffix);
 * resources for every additional language are placed into **SomeResources.XX.resx** file, where **XX** - culture code (for example, **de** - for German, or **ru** - for Russian).
 * the base ResX file and files for additional languages are placed in the same folder.
 
-Basically, it's a common approach of project localization.
+You can insert and delete resources only in the base ResX file. The tool has a feature for synchronizing resources in different languages.
+
+## Synchronizing resource files
+
+## Exporting resources which should be translated
+
+##
