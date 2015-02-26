@@ -2,7 +2,7 @@
 
 Is not finished yet...
 
-The project should localized the same way as it is [expected](#The-expected-approach-for-localization). Otherwise, the tool will not help much with translation. The tool was designed not only for simplifying developers life, but also for people who translate text into different languages and doesn't know much about software development.
+The project should localized the same way as it is [expected](#the-expected-approach-for-localization). Otherwise, the tool will not help much with translation. The tool was designed not only for simplifying developers life, but also for people who translate text into different languages and doesn't know much about software development.
 
 The UI contains several tabs corresponding to different project functions.
 
