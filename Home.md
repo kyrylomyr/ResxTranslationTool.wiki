@@ -77,4 +77,14 @@ Basically, the tab is created for translators and serves as a simple editor. You
 
 ## Importing translated resources
 
+The **Import and update feature** allows updating of all resources with the translated values.
+
 [[Import_and_update_Tab_Screenshot.png]]
+
+The following steps should be done:
+
+1. Select the **Solution file** (.sln). The ResX files in the solution folder (and all subfolders) will be updated.
+1. **Open** the **Translation file**. The file content will be shown in the grid.
+1. Click the **Update Solution**.
+
+The tool during the update goes through all grid entries, opens ResX files where each entry was taken from and updates values with the **Translated Text**.
