@@ -37,8 +37,16 @@ However, the idea is that developers don't have to translate the project into di
 
 ## Synchronizing resource files
 
+[[Synchronize_Tab_Screenshot.png]]
+
 ## Exporting resources for translation
+
+[[Scan_and_export_Tab_Screenshot.png]]
 
 ## Translating resources
 
+[[Translate_Tab_Screenshot.png]]
+
 ## Importing translated resources
+
+[[Import_and_update_Tab_Screenshot.png]]
