@@ -1,5 +1,11 @@
 # Documentation
 
+[About the tool](#about-the-tool)
+[The expected approach for localization](#the-expected-approach-for-localization)
+[Synchronizing resource files](#synchronizing-resource-files)
+[Exporting resources for translation](#exporting-resources-for-translation)
+[Translating resources](#translating-resources)
+[Importing translated resources](#importing-translated-resources)
 
 ## About the tool
 
