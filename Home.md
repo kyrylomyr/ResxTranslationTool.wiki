@@ -54,14 +54,14 @@ After completion the tool shows a suggestion to open log file that contains info
 
 ## Exporting resources for translation
 
-The **Scan and export feature** searches for all tagged resources and saves them to XML file that then can be sent to the translator.
+The **Scan and export feature** searches for all tagged resources and saves them to the XML file that then can be sent to the translator.
 
 [[Scan_and_export_Tab_Screenshot.png]]
 
-In order to scan resources in ResX files you should:
+In order to scan ResX files you should:
 
 1. Select the **Solution file** (.sln).
-1. Fill in the **Resource file mask**. Note, that it's better to write mask only for files with the same language. Otherwise, you will have a list of not translated resources with mixed languages.
+1. Fill in the **Resource file mask**. Note, that it is better to write mask only for files with the same language. Otherwise, you will get a list of resources for translation with mixed languages.
 1. Fill in the **Resource tag**.
 1. Click the **Scan Solution** button.
 
