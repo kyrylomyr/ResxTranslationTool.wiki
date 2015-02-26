@@ -37,9 +37,11 @@ However, the idea is that developers don't have to translate the project into di
 
 ## Synchronizing resource files
 
-In order to synchronize resources in ResX files you should select solution file (.sln) and click **Synchronize Solution Resources**.
+The **Synchronize function** checks resource files for invalid text entries and fixes files by removing old unnecessary entries and adding missing ones.
 
 [[Synchronize_Tab_Screenshot.png]]
+
+In order to synchronize resources in ResX files you should select the **Solution file** (.sln) and click the **Synchronize Solution Resources** button.
 
 The tool searches for all resources in solution folder (including subfolders) which have files for different languages: only base files with at least one additional language file will be processed.
 
@@ -52,7 +54,18 @@ After completion the tool shows a suggestion to open log file that contains info
 
 ## Exporting resources for translation
 
+The **Scan and export feature** searches for all tagged resources and saves them to XML file that then can be sent to the translator.
+
 [[Scan_and_export_Tab_Screenshot.png]]
+
+In order to scan resources in ResX files you should:
+
+1. Select the **Solution file** (.sln).
+1. Fill in the **Resource file mask**. Note, that it's better to write mask only for files with the same language. Otherwise, you will have a list of not translated resources with mixed languages.
+1. Fill in the **Resource tag**.
+1. Click the **Scan Solution** button.
+
+The tool finds all resource files by the specified mask and collects all entries which have a value with the specified tag. The list of found entries will be shown in the grid. Then you can save it to the file by pressing **Save** button.
 
 ## Translating resources
 
