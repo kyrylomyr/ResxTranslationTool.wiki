@@ -9,7 +9,7 @@ The project should be localized by putting different text resources into ResX fi
 * resources for every additional language are placed into **SomeResources.XX.resx** file, where **XX** - culture code (for example, **de** - for German, or **ru** - for Russian).
 * the base ResX file and files for additional languages are placed in the same folder.
 
-You can insert and delete resources only in the base ResX file. The tool has a feature for synchronizing resources in different languages.
+You can insert and delete resources only in the base ResX file. The tool has a feature for [synchronizing resources](#synchronizing-resource-files) in different languages.
 
 ## Synchronizing resource files
 
