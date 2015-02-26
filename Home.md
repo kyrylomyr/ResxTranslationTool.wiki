@@ -1,6 +1,7 @@
 # Documentation
 
-Is not finished yet...
+
+## About the tool
 
 The tool is designed not only for simplifying developers life, but also for people who translate text into different languages and doesn't know much about software development.
 
