@@ -24,6 +24,6 @@ However, the idea is that developers don't have to translate the project into di
 
 ## Synchronizing resource files
 
-## Exporting resources which should be translated
+## Exporting resources for translation
 
 ## Importing translated resources
