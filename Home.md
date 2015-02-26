@@ -9,7 +9,7 @@
 
 ## About the tool
 
-[[AppIcon.png]]
+[[AppIcon.png|float]]
 
 The tool is designed not only for simplifying developers life, but also for people who translate text into different languages and doesn't know much about software development.
 
